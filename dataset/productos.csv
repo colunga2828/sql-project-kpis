@@ -1,0 +1,6 @@
+producto_id,nombre_producto,categoria,precio_unitario
+1,Yogurt,Lácteos,15.5
+2,Cereal,Cereales,22.0
+3,Agua,Bebidas,10.0
+4,Pan,Panadería,12.0
+5,Congelado,Congelados,30.0
